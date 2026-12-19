@@ -6,11 +6,9 @@
 
 为玩家提供几乎无限数量的个人仓库 —— 自定义菜单、自动拾取、兑换券、限时仓库权限与管理员离线查询一应俱全。
 
-[![Version](https://img.shields.io/badge/version-7.7.11-blue?style=flat-square)](https://github.com/YXMAX/PlayerInv-Lightweight/releases)
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.12.x%20~%2026.x-3fb950?style=flat-square)]()
 [![License](https://img.shields.io/badge/License-Apache--2.0-orange?style=flat-square)](https://www.apache.org/licenses/LICENSE-2.0.html)
 [![Folia](https://img.shields.io/badge/Folia-Supported-ff6b35?style=flat-square)]()
-[![bStats](https://img.shields.io/badge/bStats-20554-ffcc00?style=flat-square)]()
 
 [MineBBS 发布页](https://www.minebbs.com/resources/playerinv-lightweight-x-x.7117/) · [English README](readme_us/README.md) · [开发者 API](https://github.com/YXMAX/playerinv-api) · [问题反馈](https://github.com/YXMAX/PlayerInv-Lightweight/issues)
 

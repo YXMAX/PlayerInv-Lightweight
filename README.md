@@ -12,6 +12,8 @@
 
 [MineBBS 发布页](https://www.minebbs.com/resources/playerinv-lightweight-x-x.7117/) · [English README](readme_us/README.md) · [开发者 API](https://github.com/YXMAX/playerinv-api) · [问题反馈](https://github.com/YXMAX/PlayerInv-Lightweight/issues)
 
+[![bstats](https://bstats.org/signatures/bukkit/PlayerInv.svg)]()
+
 </div>
 
 ---

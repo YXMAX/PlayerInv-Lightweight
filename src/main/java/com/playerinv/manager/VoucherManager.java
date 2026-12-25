@@ -172,14 +172,11 @@ public class VoucherManager {
         PlayerInv.getScheduler().asyncScheduler().runDelayed(task -> {
             voucherCooldown.remove(player.getName());
         }, Duration.ofSeconds(1));
-        if(player.isOp() || hasPermission(player, PermissionEnums.INV_ALL) || hasPermission(player,PermissionEnums.COMMAND_ADMIN)){
-            sendMessages(player, LocaleEnums.Voucher_full);
-            return;
-        }
         String large = NBT.get(item,nbt -> (String) nbt.getString("playerinv:large"));
-        MessageUtil.sendDebug("获取到的兑换券value: " + large);
+        String medium = NBT.get(item,nbt -> (String) nbt.getString("playerinv:medium"));
         if(large != null && !large.trim().isEmpty()){
-            if(hasPermission(player,PermissionEnums.LARGE_ALL)){
+            MessageUtil.sendDebug("确认为大型仓库兑换券: " + large);
+            if(player.isOp() || hasPermission(player, PermissionEnums.INV_ALL) || hasPermission(player,PermissionEnums.COMMAND_ADMIN) || hasPermission(player,PermissionEnums.LARGE_ALL)){
                 sendMessages(player, LocaleEnums.Voucher_full);
                 return;
             }
@@ -193,11 +190,9 @@ public class VoucherManager {
                 this.verifyVoucher(player,item,1);
             }
             return;
-        }
-        String medium = NBT.get(item,nbt -> (String) nbt.getString("playerinv:medium"));
-        MessageUtil.sendDebug("获取到的兑换券value: " + medium);
-        if(medium != null && !medium.trim().isEmpty()){
-            if(hasPermission(player,PermissionEnums.MEDIUM_ALL)){
+        } else if(medium != null && !medium.trim().isEmpty()){
+            MessageUtil.sendDebug("确认为中型仓库兑换券: " + large);
+            if(player.isOp() || hasPermission(player, PermissionEnums.INV_ALL) || hasPermission(player,PermissionEnums.COMMAND_ADMIN) || hasPermission(player,PermissionEnums.MEDIUM_ALL)){
                 sendMessages(player, LocaleEnums.Voucher_full);
                 return;
             }
